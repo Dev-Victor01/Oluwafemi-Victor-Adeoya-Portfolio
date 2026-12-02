@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#030712">
+  <meta name="description" content="Explore completed and in-progress frontend development projects by Oluwafemi Victor Adeoya.">
+  <link href="./output.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <title>Projects | Oluwafemi Victor Adeoya</title>
+</head>
+<body class="min-h-screen overflow-x-hidden bg-gray-950 text-white antialiased">
+  <header class="sticky top-0 z-50 border-b border-gray-800 bg-gray-900/95 shadow-lg backdrop-blur">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-4 sm:px-8 lg:px-10">
+      <a href="./index.html#home" class="text-2xl font-extrabold tracking-tight">OV<span class="text-blue-500">.</span></a>
+      <nav class="flex items-center gap-5 text-sm font-semibold sm:gap-8">
+        <a href="./index.html#home" class="text-gray-300 transition hover:text-blue-400">Home</a>
+        <a href="./index.html#about" class="hidden text-gray-300 transition hover:text-blue-400 sm:inline">About</a>
+        <a href="./projects.html" aria-current="page" class="text-blue-400">Projects</a>
+        <a href="./index.html#contact" class="rounded-lg bg-blue-600 px-4 py-2.5 text-white transition hover:bg-blue-700">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="px-5 py-20 sm:px-8 lg:px-10">
+      <div class="mx-auto max-w-7xl">
+        <div class="mb-12 text-center">
+          <p class="mb-3 font-semibold uppercase tracking-[0.2em] text-blue-500">My Work</p>
+          <h1 class="text-4xl font-extrabold sm:text-5xl">All <span class="text-blue-500">Projects</span></h1>
+          <p class="mx-auto mt-5 max-w-2xl leading-7 text-gray-400">A collection of websites and interfaces I've built. Explore completed work and projects currently in progress.</p>
+        </div>
+
+        <div class="mb-10 flex flex-wrap justify-center gap-3" role="group" aria-label="Filter projects">
+          <button type="button" data-filter="all" aria-pressed="true" class="project-filter is-active rounded-full border border-blue-500 bg-blue-600 px-5 py-2 text-sm font-semibold text-white transition">All Projects</button>
+          <button type="button" data-filter="completed" aria-pressed="false" class="project-filter rounded-full border border-gray-700 px-5 py-2 text-sm font-semibold text-gray-300 transition hover:border-blue-500 hover:text-white">Completed</button>
+          <button type="button" data-filter="in-progress" aria-pressed="false" class="project-filter rounded-full border border-gray-700 px-5 py-2 text-sm font-semibold text-gray-300 transition hover:border-blue-500 hover:text-white">In Progress</button>
+        </div>
+
+        <div id="all-projects" class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3" aria-live="polite"></div>
+        <p id="projects-empty" class="hidden py-12 text-center text-gray-400">There are no projects in this category yet.</p>
+
+        <div class="mt-16 text-center">
+          <a href="./index.html#projects" class="inline-flex items-center gap-2 rounded-lg border border-gray-700 px-6 py-3 font-semibold text-gray-200 transition hover:border-blue-500 hover:text-blue-400"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to Homepage</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-gray-800 bg-gray-950 px-5 py-8 text-center text-sm text-gray-500">
+    &copy; <span id="current-year"></span> Oluwafemi Victor Adeoya. All Rights Reserved.
+  </footer>
+  <script src="./js/projects.js" defer></script>
+  <script>
+    document.getElementById("current-year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

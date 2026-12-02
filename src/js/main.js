@@ -137,12 +137,6 @@ document.addEventListener("DOMContentLoaded", () => {
         return;
       }
 
-      if (EMAILJS_PUBLIC_KEY === "a_4oeDH1N3FO_e4YC") {
-        formStatus.textContent = "Add your EmailJS public key in src/js/main.js to activate this form.";
-        formStatus.className = "text-center text-sm text-amber-400";
-        return;
-      }
-
       const originalButtonContent = submitButton.innerHTML;
       submitButton.disabled = true;
       submitButton.classList.add("cursor-not-allowed", "opacity-70");
